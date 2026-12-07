@@ -1,0 +1,15 @@
+# ==============================================================================
+# Module 8: Responsible AI, Governance & Security - Endpoint Configuration
+# Copy this file to .env and populate endpoint URIs (do NOT store raw API keys!)
+# Authentication uses DefaultAzureCredential (az login / Managed Identity) + Key Vault
+# ==============================================================================
+
+
+AZURE_KEY_VAULT_NAME="kv-gov-lab-fabric-aca"
+
+AZURE_OPENAI_ENDPOINT_SECRET="AzureOpenAIEndpoint"
+CONTENT_SAFETY_ENDPOINT_SECRET="ContentSafetyEndpoint"
+
+AZURE_OPENAI_DEPLOYMENT_NAME="gpt-5.4-mini"
+AZURE_EMBEDDING_DEPLOYMENT_NAME="text-embedding-3-small"
+
